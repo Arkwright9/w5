@@ -54,7 +54,6 @@ public class LoginController extends HttpServlet {
                 resp.addCookie(rememberCookie);
             }
 
-
             HttpSession session = req.getSession();
             session.setAttribute("loginInfo", memberDTO);
             resp.sendRedirect("/todo/list");
